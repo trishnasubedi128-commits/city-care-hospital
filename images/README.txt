@@ -1,0 +1,1 @@
+This folder is for your images (doctor photos, facility photos, logo). Add real .jpg/.png files here with the exact filenames used in the HTML (doctor1.jpg, facility1.jpg, etc.) or update the filenames in the HTML to match your images.

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | City Care Hospital</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon" aria-hidden="true">+</span>
+        City Care Hospital
+      </a>
+      <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="doctors.html">Doctors</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="appointment.html">Appointment</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="padding: 50px 0;">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p>Have a question, or need help with something that isn't an emergency? Reach out below.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container grid" style="grid-template-columns: 1fr 1fr; align-items: start;">
+        <form id="contact-form" class="form-wrapper" novalidate>
+          <div class="form-group">
+            <label for="name">Full Name <span class="required">*</span></label>
+            <input type="text" id="name" name="name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address <span class="required">*</span></label>
+            <input type="email" id="email" name="email" required>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message <span class="required">*</span></label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+
+          <button type="submit" class="btn">Send Message</button>
+          <div class="form-feedback" id="form-feedback" role="alert"></div>
+        </form>
+
+        <div class="form-wrapper">
+          <h3 style="color: var(--primary-dark); margin-bottom: 16px;">Get in Touch</h3>
+          <p style="margin-bottom: 10px;"><strong>Address:</strong> 123 Wellness Street, Sydney NSW 2000</p>
+          <p style="margin-bottom: 10px;"><strong>Emergency Line:</strong> (02) 1234 5678</p>
+          <p style="margin-bottom: 10px;"><strong>General Enquiries:</strong> (02) 8765 4321</p>
+          <p style="margin-bottom: 20px;"><strong>Email:</strong> info@citycarehospital.com.au</p>
+          <p style="margin-bottom: 10px; font-weight: 600; color: var(--primary-dark);">Follow Us</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook" style="background-color: var(--light-bg); color: var(--primary-color);">F</a>
+            <a href="#" aria-label="Instagram" style="background-color: var(--light-bg); color: var(--primary-color);">I</a>
+            <a href="#" aria-label="Twitter" style="background-color: var(--light-bg); color: var(--primary-color);">T</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>City Care Hospital</h4>
+          <p>Providing quality healthcare with compassion, since 1999.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="doctors.html">Our Doctors</a></li>
+            <li><a href="appointment.html">Book Appointment</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>123 Wellness Street, Sydney NSW</li>
+            <li>Emergency: (02) 1234 5678</li>
+            <li>info@citycarehospital.com.au</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Follow Us</h4>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook">F</a>
+            <a href="#" aria-label="Instagram">I</a>
+            <a href="#" aria-label="Twitter">T</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 City Care Hospital. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

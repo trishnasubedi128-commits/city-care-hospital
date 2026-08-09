@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book an Appointment | City Care Hospital</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon" aria-hidden="true">+</span>
+        City Care Hospital
+      </a>
+      <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="doctors.html">Doctors</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="appointment.html" aria-current="page">Appointment</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="padding: 50px 0;">
+      <div class="container">
+        <h1>Book an Appointment</h1>
+        <p>Fill out the form below and our team will contact you to confirm your booking. This is a prototype form — in a live system it would connect to our scheduling database.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <form id="appointment-form" class="form-wrapper" novalidate>
+          <div class="form-group">
+            <label for="patient-name">Full Name <span class="required">*</span></label>
+            <input type="text" id="patient-name" name="patient-name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="patient-phone">Phone Number <span class="required">*</span></label>
+            <input type="tel" id="patient-phone" name="patient-phone" required>
+          </div>
+
+          <div class="form-group">
+            <label for="patient-email">Email Address</label>
+            <input type="email" id="patient-email" name="patient-email">
+          </div>
+
+          <div class="form-group">
+            <label for="department">Department <span class="required">*</span></label>
+            <select id="department" name="department" required>
+              <option value="">Select a department</option>
+              <option value="cardiology">Cardiology</option>
+              <option value="emergency">Emergency Care</option>
+              <option value="pediatrics">Pediatrics</option>
+              <option value="orthopedics">Orthopedics</option>
+              <option value="general">General Medicine</option>
+              <option value="neurology">Neurology</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="preferred-date">Preferred Date <span class="required">*</span></label>
+            <input type="date" id="preferred-date" name="preferred-date" required>
+          </div>
+
+          <div class="form-group">
+            <label for="notes">Additional Notes</label>
+            <textarea id="notes" name="notes" placeholder="Briefly describe your reason for visit"></textarea>
+          </div>
+
+          <button type="submit" class="btn">Request Appointment</button>
+          <div class="form-feedback" id="appointment-feedback" role="alert"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>City Care Hospital</h4>
+          <p>Providing quality healthcare with compassion, since 1999.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="doctors.html">Our Doctors</a></li>
+            <li><a href="appointment.html">Book Appointment</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li>123 Wellness Street, Sydney NSW</li>
+            <li>Emergency: (02) 1234 5678</li>
+            <li>info@citycarehospital.com.au</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Follow Us</h4>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook">F</a>
+            <a href="#" aria-label="Instagram">I</a>
+            <a href="#" aria-label="Twitter">T</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 City Care Hospital. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
